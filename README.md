@@ -169,7 +169,7 @@ system has also been deployed for operational forecasting in Pakistan.
 
 Operational forecasting in China requires real-time access to 3-D radar
 reflectivity data through Tianqing. Users can follow the
-[radar data preprocessing procedure](#convert-original-radar-files)
+'Convert original radar files'
 described above to crop and prepare the raw radar data for their region
 of interest and feed the processed data into Nowcast3D, or contact us
 for assistance with operational deployment.
