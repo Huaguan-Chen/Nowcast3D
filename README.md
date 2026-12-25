@@ -150,21 +150,35 @@ geographic crop near the bottom of the script:
 python Radardata2npy.py
 ```
 
-## Important note
+## Training Data Availability
 
-With authorization from the participating institutions, **data preparation
-and model training for model configurations** were carried out at
-the **China Meteorological Administration Earth System Modeling and Prediction
-Center** and the **Tianjin Meteorological Observatory**.
+Under the confidentiality agreement we signed, we cannot publicly release
+the radar data provided by the China Meteorological Administration (CMA)
+for model training. Authorized CMA personnel can access and download
+these data through Tianqing (天擎), the CMA's meteorological data platform.
 
-We also **expanded the training dataset** to support operational deployment.
+With authorization from the CMA Earth System Modeling and Prediction
+Centre and the Tianjin Meteorological Observatory, all data processing
+and model training were conducted on their respective internal servers.
 
-To extend the radar reflectivity input from the original **`24 x 256 x 256`**
-to **`24 x 512 x 512`** while minimizing performance degradation, the **model
-architecture was simplified** to meet operational deployment requirements.
-The system has been **deployed and is currently in operational use** in
-**Tianjin, Hebei, Guangxi, and other regions of China**, as well as in
-**Pakistan**.
+## Operational Deployment
 
-Please note that the **released checkpoints is not the best-performing checkpoints**. The **best-performing checkpoints are used in operational
-deployments**. They are **confidential** and **will not be made public**.
+Nowcast3D is currently in operational use at nine frontline meteorological
+agencies in China, including those in Tianjin, Hebei, and Guangxi. The
+system has also been deployed for operational forecasting in Pakistan.
+
+Operational forecasting in China requires real-time access to 3-D radar
+reflectivity data through Tianqing. Users can follow the
+[radar data preprocessing procedure](#convert-original-radar-files)
+described above to crop and prepare the raw radar data for their region
+of interest and feed the processed data into Nowcast3D, or contact us
+for assistance with operational deployment.
+
+To support operational deployment, we expanded the training dataset and
+simplified the model architecture to accommodate larger radar reflectivity
+volumes, increasing the input dimensions from `24 × 256 × 256` to
+`24 × 512 × 512`.
+
+The best-performing checkpoints are used in operational deployments and
+remain confidential. The publicly released checkpoints are provided for
+research and demonstration purposes.
